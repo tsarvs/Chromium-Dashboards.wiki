@@ -49,8 +49,7 @@ Uncomment this:
 
 `##@chromium-browser --noerrdialogs --kiosk ~/Desktop/res/dashboards.html`
 
-If you're javascript is in a different location, then you will have to update the location in the working config file.
-
+If you're javascript is in a different location, then you will have to update the location in the working config file. Once your javascript is correctly set up, and your config file is addressed to point to the javascript, then all is done. Reboot your pi, and sit back and see.
  
 ##Run
-
+Now that everything has loaded, and your dashboard is fully working, you will only be able to view and explore the URL shown in the kiosk. If you want to access the CLI in order to gain more functionality, all you have to do is hit 'CTRL + ALT + F2'. From here you can do whatever the raspberry pi's command prompt empowers you to do.
