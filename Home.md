@@ -10,7 +10,7 @@ Install the formatter according to the setup software, and once finished, run th
 
 ![The Card Formatter Program](https://www.blackvue.com/wp-content/uploads/2016/04/sd-formatter.png)  
 
-Once formatted, we must install NOOBS onto the card. For this project we are using NOOBS 2.0.0, so download the zip from the raspberry pi foundation website and then extract it to your card so everything is unpackaged. Once you do that, safely eject your card, put it in the pi, and boot that sucker up!
+Once formatted, we must install NOOBS onto the card. For this project we are using NOOBS 2.0.0, so download the zip from [The Raspberry Pi Foundation website](https://www.raspberrypi.org/downloads/noobs/) and then extract it to your card so everything is unpackaged. Once you do that, safely eject your card, put it in the pi, and boot that sucker up!
 
 Note: If you use the QUICK FORMAT TYPE and it does not work your first time, try formatting the card again, but this time select FULL (OverWrite) for the FORMAT TYPE.  
 
