@@ -19,7 +19,15 @@ If everything worked out, NOOBS should have been able to successfully boot onto 
 
 Note: For other OSes -- and even different versions of the same OS -- the location of the configuration file will probably be different that the one we are using for our Raspbian. As a next step in this project, I want to try and extend the config capabilities to multiple configurations
 
+Now we have a fully functioning desktop computer. Similar to clay or play-doh, our raspberry pi is ready to be molded into whatever we want it to be. For this project, the main purpose for the raspberry pi to show a URL dashboard on startup. A URL dashboard is similar to a web browser, but the difference is that no border, no search bar, or no scroll slide is seen on the dashboard, giving it a clean appearance.
 
+So download the files on this repository, and put them on your pi. For ease of configuration, all you have to do is run the setup script using command prompt. What this should do is put all of the dashboard files onto the desktop, and then automatically copy our version of the config file over to the raspberry pi's config file location.
+
+As a default setting, the config is set to only show one single URL (default: www.google.com). If you wish to change the URL, go to the location of the raspberry pi's working config file and change the URL behind the @Chromium-browser command.
+
+If you wish to enable the rotating dashboards, go to the pi's working config file and comment out the following line:  
+
+@chromium-browser --noerrdialogs --kiosk www.google.com
 
 ##Javascript
 
