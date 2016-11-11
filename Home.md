@@ -31,5 +31,12 @@ If you wish to enable the rotating dashboards, go to the pi's working config fil
 
 ##Javascript
 
+The javascript is used by the dashboard browser to iterate through an array of URLs and respective set times. 
+
+The first step is editing the javascript files to add URLs and their show length. To do this, we must use the following syntax:
+
+	  urls.push('http://www.drawingwithnumbers.artisart.org/');
+	  times.push(60);
+
 ##Run
 
