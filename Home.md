@@ -41,11 +41,11 @@ The first step is editing the javascript files to add URLs and their show length
 These lines should then be added to the startURLRotation() method.
 
 Once that is done, all we have to do is change the config file so that it displays the javascript upon boot, so go to the pi's working config file location.  
-Comment out this:  
-	  @chromium-browser --noerrdialogs --kiosk www.google.com  
+Comment out this:    
+		  '@chromium-browser --noerrdialogs --kiosk www.google.com'
 
-Uncomment this:  
-	  ##@chromium-browser --noerrdialogs --kiosk ~/Desktop/res/dashboards.html
+Uncomment this:     
+'##@chromium-browser --noerrdialogs --kiosk ~/Desktop/res/dashboards.html'
 
 If you're javascript is in a different location, then you will have to update the location in the working config file.
 
