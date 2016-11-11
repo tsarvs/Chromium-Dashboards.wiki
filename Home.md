@@ -27,7 +27,7 @@ As a default setting, the config is set to only show one single URL (default: ww
 
 If you wish to enable the rotating dashboards, go to the pi's working config file and comment out the following line:  
 
-@chromium-browser --noerrdialogs --kiosk www.google.com
+`@chromium-browser --noerrdialogs --kiosk www.google.com`
 
 ##Javascript
 
