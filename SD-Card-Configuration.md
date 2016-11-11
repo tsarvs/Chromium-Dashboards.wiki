@@ -1,4 +1,3 @@
-##SD Card Configuration
 First off, download the SD card formatter. This is used so that the raspberry pi will be able to interact with the SD card.
 
 Download:  
