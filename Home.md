@@ -8,7 +8,7 @@ Download:
 
 Install the formatter according to the setup software. Once finished, insert an empty SD card into your laptop and run the fully-set-up formatting software.
 
-![The Card Formatter Program](file:///C:/Users/tsarver/Music/TV%20Dashboards/Screenshots/initialFormatterScreen.png)
+![The Card Formatter Program](https://www.blackvue.com/wp-content/uploads/2016/04/sd-formatter.png)
 
 ##Download
 
