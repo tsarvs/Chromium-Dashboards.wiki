@@ -19,7 +19,7 @@ If everything worked out, NOOBS should have been able to successfully boot onto 
 
 Now we have a fully functioning desktop computer. Similar to clay or play-doh, our raspberry pi is ready to be molded into whatever we want it to be. For this project, the main purpose for the raspberry pi to show a URL dashboard on startup. A URL dashboard is similar to a web browser, but the difference is that no border, no search bar, or no scroll slide is seen on the dashboard, giving it a clean appearance.
 
-Note: For other OSes -- and even different versions of the same OS -- the location of the configuration file will probably be different that the one we are using for our Raspbian. As a next step in this project, I want to try and extend the config capabilities to multiple configurations. In our case, we are using the following as our configuration location:
+Note: For other OSes -- and even different versions of the same OS -- the location of the configuration file will probably be slightly different that the one we are using for our Raspbian. As a next step in this project, I want to try and extend the config capabilities to multiple configurations. In our case, we are using the following as our configuration location:
 
 `~/.config/lxsession/LXDE-pi/autostart`
 
