@@ -38,7 +38,7 @@ The javascript is used by the dashboard browser to iterate through an array of U
 The first step is editing the javascript files to add URLs and their show length. To do this, we must use the following syntax:
 
 `urls.push('http://www.drawingwithnumbers.artisart.org/');`  
-`times.push(60);`
+`times.push(60);` 
 
 These lines should then be added to the startURLRotation() method.
 
